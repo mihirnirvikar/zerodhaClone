@@ -20,7 +20,7 @@ function Pricing() {
                             <h1 className="mb-5">₹0</h1>
                             <p>Free equity delivery and <br></br> direct mutual funds</p>
                         </div>
-                        <div className="col-6 p-2mb-5 border" >
+                        <div className="col-6 p-2  border" >
                             <h1 className="mb-5">₹20</h1>
                             <p>Intraday and F&O</p>
                         </div>
